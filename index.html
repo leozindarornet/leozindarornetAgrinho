@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultura Sustentável no Paraná</title>
+    <style>
+        /* Configurações Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Seção de Introdução */
+        .intro {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .intro h2 {
+            color: #2e6f40;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Cards de Práticas Sustentáveis */
+        .grid-praticas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid #2e6f40;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2e6f40;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Destaque / Infográfico */
+        .destaque {
+            background-color: #e2ede4;
+            border-left: 6px solid #1b4d29;
+            padding: 30px;
+            margin: 50px 0;
+            border-radius: 4px;
+        }
+
+        .destaque h3 {
+            color: #1b4d29;
+            margin-bottom: 10px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b4d29;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade para telas menores */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            header p { font-size: 1rem; }
+            .intro h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agricultura Sustentável</h1>
+        <p>Como o Paraná concilia alta produtividade com a preservação ambiental e o cuidado com o solo.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="intro">
+            <h2>O Paraná na Vanguarda Verde</h2>
+            <p>O estado do Paraná é uma das principais potências agrícolas do Brasil. Para manter essa liderança sem esgotar os recursos naturais, produtores paranaenses adotam técnicas inovadoras que protegem a biodiversidade, a água e o solo.</p>
+        </section>
+
+        <section>
+            <h2 style="color: #1b4d29; text-align: center; margin-bottom: 20px;">Pilares da Sustentabilidade no Campo</h2>
+            
+            <div class="grid-praticas">
+                <div class="card">
+                    <h3>Plantio Direto na Palha</h3>
+                    <p>O Paraná é pioneiro nessa técnica que evita revirar o solo. A palha das colheitas anteriores protege a terra contra a erosão, mantém a umidade e reduz a necessidade de defensivos químicos.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Manejo Integrado de Pragas (MIP)</h3>
+                    <p>Uso estratégico de controle biológico (como insetos benéficos) para combater pragas. Isso reduz drasticamente a aplicação de agroquímicos, protegendo a saúde do ecossistema e do consumidor.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Conservação de Solos e Água</h3>
+                    <p>Projetos estaduais incentivam o terraceamento das lavouras e a proteção de matas ciliares, garantindo que as bacias hidrográficas do estado continuem limpas e perenes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="destaque">
+            <h3>O Futuro é Agroecológico</h3>
+            <p>Além das grandes lavouras de grãos, o Paraná se destaca pelo incentivo à agricultura familiar e à produção orgânica. O estado conta com programas públicos que certificam pequenos produtores, levando alimentos saudáveis para as mesas locais e para a merenda escolar da rede pública.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Conscientização sobre a Agricultura Sustentável no Paraná.</p>
+    </footer>
+
+</body>
+</html>
